@@ -8,12 +8,16 @@ The refresh adds red and simplifies the message. Lead with the product and the i
 
 ### Color reference
 
-- Navy — `#021D4A`
-- Deep blue — `#012269`
-- Red — `#961B2F`
-- Light blue — `#9ACBEB`
+Use only these four brand colors for Installed Sales. The selection follows page 6 of the Installed Sales Signage Manual. The Pantone and HEX values come from page 23 of the September 2025 Employer Brand Guidelines.
 
-These descriptive names and approximate RGB values come from the embedded color strip on page 6. Use approved artwork for production color matching.
+| Color | Pantone | HEX |
+| --- | --- | --- |
+| Navy | 2768 C | `#071D49` |
+| Deep blue | 280 C | `#012169` |
+| Red | 7427 C | `#971B2F` |
+| Light blue | 291 C | `#9BCBEB` |
+
+For Pantone 2768 C, the guide’s printed RGB and HEX values disagree. Use the printed HEX #071D49 for digital work.
 
 ## Choose the layout by fixture
 
